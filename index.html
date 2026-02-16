@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car World</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen w-full bg-cyan-100 px-4">
+
+    <h1 class="text-3xl font-bold mt-8 text-center">CAR WORLD</h1>
+
+    <!-- Main Container -->
+    <div class="flex flex-col lg:flex-row justify-center items-center gap-8 mt-10">
+
+        <!-- STORE DATA -->
+        <div class="bg-zinc-50 w-full max-w-md rounded-xl p-8 shadow-md">
+            <p class="font-bold text-lg">Car Name</p>
+            <input id="name" class="bg-white border border-gray-800 rounded w-full h-10 mt-2 pl-3 font-semibold text-gray-900"
+                type="text" placeholder="car brand">
+
+            <p class="font-bold text-lg mt-6">Car Price</p>
+            <input id="price" class="bg-white border border-gray-800 rounded w-full h-10 mt-2 pl-3 font-semibold text-gray-900"
+                type="text" placeholder="price">
+
+            <p class="font-bold text-lg mt-6">Key</p>
+            <input id="key" class="bg-white border border-gray-800 rounded w-full h-10 mt-2 pl-3 font-semibold text-gray-900"
+                type="text" placeholder="key">
+
+            <div class="text-center mt-6">
+                <button onclick="storeData()"
+                    class="text-white font-bold w-32 h-10 bg-black rounded-lg hover:bg-gray-800 transition">
+                    Store Data
+                </button>
+            </div>
+        </div>
+
+        <!-- RETRIEVE DATA -->
+        <div class="bg-zinc-50 w-full max-w-md rounded-xl p-8 shadow-md">
+            <p class="font-bold text-lg">Retrieve Key</p>
+            <input id="retrieveKey"
+                class="bg-white border border-gray-800 rounded w-full h-10 mt-2 pl-3 font-semibold text-gray-900"
+                type="text" placeholder="Enter key to retrieve item">
+
+            <div class="text-center mt-6">
+                <button onclick="retrieveData()"
+                    class="text-white font-bold w-36 h-10 bg-black rounded-lg hover:bg-gray-800 transition">
+                    Retrieve Data
+                </button>
+            </div>
+
+            <div id="result" class="mt-6 overflow-x-auto"></div>
+        </div>
+
+        <!-- REMOVE DATA -->
+        <div class="bg-zinc-50 w-full max-w-md rounded-xl p-8 shadow-md">
+            <p class="font-bold text-lg">Remove Data</p>
+            <input id="removeKey"
+                class="bg-white border border-gray-800 rounded w-full h-10 mt-2 pl-3 font-semibold text-gray-900"
+                type="text" placeholder="Enter key to remove item">
+
+            <div class="text-center mt-6">
+                <button onclick="removeData()"
+                    class="text-white font-bold w-36 h-10 bg-black rounded-lg hover:bg-gray-800 transition">
+                    Remove Data
+                </button>
+            </div>
+
+            <div id="removeResult" class="mt-6 text-center"></div>
+        </div>
+    </div>
+
+    <!-- CLEAR ALL -->
+    <div class="text-center mt-12 mb-10">
+        <button onclick="clearAllRecords()"
+            class="bg-white text-black font-bold w-full max-w-5xl h-12 text-lg rounded-lg hover:bg-gray-200 transition">
+            Clear All Record
+        </button>
+    </div>
+
+    <!-- JS cdn -->
+    <script src="./script.js"></script>
+
+</body>
+</html>
